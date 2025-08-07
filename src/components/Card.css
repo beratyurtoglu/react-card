@@ -1,0 +1,33 @@
+.card {
+    width: 250px;
+    height: 300px;
+    border: 1px solid gray;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.card-img {
+    width: 100%;
+    height: 150px;
+}
+
+.card .card-desc {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p {
+    align-self: flex-start;
+}
+
+.card .card-desc button {
+    width: 100px;
+    padding: 8px;
+    background-color: blueviolet;
+    color: #fff;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
